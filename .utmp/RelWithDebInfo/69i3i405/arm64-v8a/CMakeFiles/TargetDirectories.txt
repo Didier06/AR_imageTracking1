@@ -1,0 +1,5 @@
+C:/Doc_local/Unity/AR_imageTracking1/.utmp/RelWithDebInfo/69i3i405/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/Doc_local/Unity/AR_imageTracking1/.utmp/RelWithDebInfo/69i3i405/arm64-v8a/CMakeFiles/rebuild_cache.dir
+C:/Doc_local/Unity/AR_imageTracking1/.utmp/RelWithDebInfo/69i3i405/arm64-v8a/GameActivity/CMakeFiles/game.dir
+C:/Doc_local/Unity/AR_imageTracking1/.utmp/RelWithDebInfo/69i3i405/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+C:/Doc_local/Unity/AR_imageTracking1/.utmp/RelWithDebInfo/69i3i405/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir

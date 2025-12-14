@@ -1,0 +1,2 @@
+C:\Doc_local\Unity\AR_imageTracking1\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\CMakeLists.txt
+C:\Doc_local\Unity\AR_imageTracking1\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt
